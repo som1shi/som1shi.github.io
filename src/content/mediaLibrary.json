@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-10-26T20:16:39.718Z",
+  "syncedAt": "2026-12-01T21:41:47.472Z",
   "books": [
     {
       "title": "The Pickwick Papers",
@@ -115,6 +115,26 @@
     ],
     "loved": [
       {
+        "title": "The Departed",
+        "year": 2006,
+        "rating": 4.5,
+        "liked": true,
+        "rewatch": false,
+        "watchedAt": "2026-11-26",
+        "url": "https://letterboxd.com/sarvagyas/film/the-departed/",
+        "poster": "/media/films/the-departed-2006.jpg"
+      },
+      {
+        "title": "Eternal Sunshine of the Spotless Mind",
+        "year": 2004,
+        "rating": 5,
+        "liked": true,
+        "rewatch": false,
+        "watchedAt": "2026-11-01",
+        "url": "https://letterboxd.com/sarvagyas/film/eternal-sunshine-of-the-spotless-mind/",
+        "poster": "/media/films/eternal-sunshine-of-the-spotless-mind-2004.jpg"
+      },
+      {
         "title": "Digger",
         "year": 2026,
         "rating": 4,
@@ -133,68 +153,48 @@
         "watchedAt": "2026-09-13",
         "url": "https://letterboxd.com/sarvagyas/film/dostana/",
         "poster": "/media/films/dostana-2008.jpg"
-      },
-      {
-        "title": "Veer-Zaara",
-        "year": 2004,
-        "rating": 4,
-        "liked": true,
-        "rewatch": false,
-        "watchedAt": "2026-08-22",
-        "url": "https://letterboxd.com/sarvagyas/film/veer-zaara/",
-        "poster": "/media/films/veer-zaara-2004.jpg"
-      },
-      {
-        "title": "Main Hoon Na",
-        "year": 2004,
-        "rating": 3.5,
-        "liked": true,
-        "rewatch": true,
-        "watchedAt": "2026-08-20",
-        "url": "https://letterboxd.com/sarvagyas/film/main-hoon-na/",
-        "poster": "/media/films/main-hoon-na-2004.jpg"
       }
     ],
     "recent": [
       {
-        "title": "You Can See Everything",
-        "year": 2026,
-        "rating": 4,
-        "liked": false,
-        "rewatch": false,
-        "watchedAt": "2026-10-24",
-        "url": "https://letterboxd.com/sarvagyas/film/you-can-see-everything/",
-        "poster": "/media/films/you-can-see-everything-2026.jpg"
-      },
-      {
-        "title": "Office Space",
-        "year": 1999,
-        "rating": 4,
-        "liked": false,
-        "rewatch": false,
-        "watchedAt": "2026-10-24",
-        "url": "https://letterboxd.com/sarvagyas/film/office-space/",
-        "poster": "/media/films/office-space-1999.jpg"
-      },
-      {
-        "title": "Primetime",
-        "year": 2026,
-        "rating": 3,
-        "liked": false,
-        "rewatch": false,
-        "watchedAt": "2026-10-10",
-        "url": "https://letterboxd.com/sarvagyas/film/primetime-2026/",
-        "poster": "/media/films/primetime-2026.jpg"
-      },
-      {
-        "title": "The Wonderful Story of Henry Sugar",
-        "year": 2023,
+        "title": "The Big Short",
+        "year": 2015,
         "rating": 3.5,
         "liked": false,
         "rewatch": false,
-        "watchedAt": "2026-10-01",
-        "url": "https://letterboxd.com/sarvagyas/film/the-wonderful-story-of-henry-sugar/",
-        "poster": "/media/films/the-wonderful-story-of-henry-sugar-2023.jpg"
+        "watchedAt": "2026-11-28",
+        "url": "https://letterboxd.com/sarvagyas/film/the-big-short/",
+        "poster": "/media/films/the-big-short-2015.jpg"
+      },
+      {
+        "title": "Get Smart",
+        "year": 2008,
+        "rating": 3.5,
+        "liked": false,
+        "rewatch": false,
+        "watchedAt": "2026-11-28",
+        "url": "https://letterboxd.com/sarvagyas/film/get-smart/",
+        "poster": "/media/films/get-smart-2008.jpg"
+      },
+      {
+        "title": "The Usual Suspects",
+        "year": 1995,
+        "rating": 4,
+        "liked": false,
+        "rewatch": false,
+        "watchedAt": "2026-11-26",
+        "url": "https://letterboxd.com/sarvagyas/film/the-usual-suspects/",
+        "poster": "/media/films/the-usual-suspects-1995.jpg"
+      },
+      {
+        "title": "The Game",
+        "year": 1997,
+        "rating": 3.5,
+        "liked": false,
+        "rewatch": false,
+        "watchedAt": "2026-11-26",
+        "url": "https://letterboxd.com/sarvagyas/film/the-game/",
+        "poster": "/media/films/the-game-1997.jpg"
       }
     ]
   }
