@@ -145,7 +145,17 @@ const syncFilms = async () => {
   return { holyGrail: await withPoster(holyGrail), loved: await withPoster(loved), recent: await withPoster(recent) };
 };
 
-const [books, films] = await Promise.all([syncBooks(), syncFilms()]);
+// Each source is optional: if one is down (Goodreads retired its RSS feeds in late 2026), keep the
+// last synced data for it and still update the other, instead of failing the whole sync.
+const previous = JSON.parse(await readFile(outFile, 'utf8').catch(() => '{}'));
+const keepOnFailure = (label, run, fallback) => run().catch((error) => {
+  console.warn(`! ${label} sync failed (${error.message}); keeping the last synced ${label.toLowerCase()}`);
+  return fallback;
+});
+const [books, films] = await Promise.all([
+  keepOnFailure('Books', syncBooks, previous.books ?? []),
+  keepOnFailure('Films', syncFilms, previous.films ?? { holyGrail: [], loved: [], recent: [] }),
+]);
 // drop covers and posters that are no longer shown
 const inUse = new Set([...books, ...Object.values(films).flat()].map((item) => item.cover ?? item.poster).filter(Boolean));
 await Promise.all(['books', 'films'].map(async (folder) => {
