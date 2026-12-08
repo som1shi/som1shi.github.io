@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T21:41:47.472Z",
+  "syncedAt": "2026-12-08T03:57:09.164Z",
   "books": [
     {
       "title": "The Pickwick Papers",
@@ -115,6 +115,16 @@
     ],
     "loved": [
       {
+        "title": "Slumdog Millionaire",
+        "year": 2008,
+        "rating": 4.5,
+        "liked": true,
+        "rewatch": false,
+        "watchedAt": "2026-12-05",
+        "url": "https://letterboxd.com/sarvagyas/film/slumdog-millionaire/",
+        "poster": "/media/films/slumdog-millionaire-2008.jpg"
+      },
+      {
         "title": "The Departed",
         "year": 2006,
         "rating": 4.5,
@@ -143,16 +153,6 @@
         "watchedAt": "2026-10-10",
         "url": "https://letterboxd.com/sarvagyas/film/digger-2026/",
         "poster": "/media/films/digger-2026.jpg"
-      },
-      {
-        "title": "Dostana",
-        "year": 2008,
-        "rating": 4,
-        "liked": true,
-        "rewatch": true,
-        "watchedAt": "2026-09-13",
-        "url": "https://letterboxd.com/sarvagyas/film/dostana/",
-        "poster": "/media/films/dostana-2008.jpg"
       }
     ],
     "recent": [
