@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T03:57:09.164Z",
+  "syncedAt": "2026-12-15T11:48:35.258Z",
   "books": [
     {
       "title": "The Pickwick Papers",
@@ -115,6 +115,16 @@
     ],
     "loved": [
       {
+        "title": "My Name Is Khan",
+        "year": 2010,
+        "rating": 4,
+        "liked": true,
+        "rewatch": false,
+        "watchedAt": "2026-12-14",
+        "url": "https://letterboxd.com/sarvagyas/film/my-name-is-khan/",
+        "poster": "/media/films/my-name-is-khan-2010.jpg"
+      },
+      {
         "title": "Slumdog Millionaire",
         "year": 2008,
         "rating": 4.5,
@@ -143,19 +153,29 @@
         "watchedAt": "2026-11-01",
         "url": "https://letterboxd.com/sarvagyas/film/eternal-sunshine-of-the-spotless-mind/",
         "poster": "/media/films/eternal-sunshine-of-the-spotless-mind-2004.jpg"
-      },
-      {
-        "title": "Digger",
-        "year": 2026,
-        "rating": 4,
-        "liked": true,
-        "rewatch": false,
-        "watchedAt": "2026-10-10",
-        "url": "https://letterboxd.com/sarvagyas/film/digger-2026/",
-        "poster": "/media/films/digger-2026.jpg"
       }
     ],
     "recent": [
+      {
+        "title": "Josephine",
+        "year": 2026,
+        "rating": 4,
+        "liked": false,
+        "rewatch": false,
+        "watchedAt": "2026-12-09",
+        "url": "https://letterboxd.com/sarvagyas/film/josephine-2026/",
+        "poster": "/media/films/josephine-2026.jpg"
+      },
+      {
+        "title": "Date Night",
+        "year": 2010,
+        "rating": 2.5,
+        "liked": false,
+        "rewatch": false,
+        "watchedAt": "2026-12-08",
+        "url": "https://letterboxd.com/sarvagyas/film/date-night/",
+        "poster": "/media/films/date-night-2010.jpg"
+      },
       {
         "title": "The Big Short",
         "year": 2015,
@@ -175,26 +195,6 @@
         "watchedAt": "2026-11-28",
         "url": "https://letterboxd.com/sarvagyas/film/get-smart/",
         "poster": "/media/films/get-smart-2008.jpg"
-      },
-      {
-        "title": "The Usual Suspects",
-        "year": 1995,
-        "rating": 4,
-        "liked": false,
-        "rewatch": false,
-        "watchedAt": "2026-11-26",
-        "url": "https://letterboxd.com/sarvagyas/film/the-usual-suspects/",
-        "poster": "/media/films/the-usual-suspects-1995.jpg"
-      },
-      {
-        "title": "The Game",
-        "year": 1997,
-        "rating": 3.5,
-        "liked": false,
-        "rewatch": false,
-        "watchedAt": "2026-11-26",
-        "url": "https://letterboxd.com/sarvagyas/film/the-game/",
-        "poster": "/media/films/the-game-1997.jpg"
       }
     ]
   }
